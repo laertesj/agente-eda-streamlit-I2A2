@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-openai
+pandas
+matplotlib
+seaborn
+openai
+plotly
+langchain-experimental
+tabulate
